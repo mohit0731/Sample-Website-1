@@ -1,0 +1,20 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# local database & uploaded runtime assets
+/data/
+/public/uploads/
+
+# environment
+.env
+.env*.local
+
+# typescript
+next-env.d.ts
+*.tsbuildinfo
